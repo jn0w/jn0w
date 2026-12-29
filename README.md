@@ -1,2 +1,1 @@
-<img width="512" height="288" alt="winter-window-small" src="https://github.com/user-attachments/assets/165b1a11-9578-4b5f-af02-9a5aa8362bd1" />
-
+<img width="878" height="394" alt="winter-window-room" src="https://github.com/user-attachments/assets/5b0a867f-9aef-4c90-9ce8-2aceef8e2deb" />
