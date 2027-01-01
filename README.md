@@ -5,6 +5,7 @@
 
 
 <img width="480" height="604" align="left" alt="Fang-Yuan-Fog-Loop" src="https://github.com/user-attachments/assets/472060e0-90d7-4a95-9954-fee37f8151f4" />
+<img width="24" height="1" align="left" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
 
 <h3>About Me</h3>
 
