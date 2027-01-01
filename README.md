@@ -6,18 +6,17 @@
 
 <img width="480" height="604" align="left" alt="Fang-Yuan-Fog-Loop" src="https://github.com/user-attachments/assets/472060e0-90d7-4a95-9954-fee37f8151f4" />
 
-## About Me
+<h3>About Me</h3>
 
-Hey, I'm **jn0w**.
-
+Hey, I'm <b>jn0w</b>.<br>
 Short one-liner or quote here—something that fits the vibe.
 
-### What I'm working on
-- **Project 1** — brief description
-- **Project 2** — brief description
-- **Learning** — whatever you're digging into right now
+<b>What I'm working on</b><br>
+• <b>Project 1</b> — brief description<br>
+• <b>Project 2</b> — brief description<br>
+• <b>Learning</b> — whatever you're digging into right now
 
-### Stack & Tools
-`Python` `Rust` `PyTorch` `Docker` `AWS`
+<b>Stack & Tools</b><br>
+<code>Python</code> <code>Rust</code> <code>PyTorch</code> <code>Docker</code> <code>AWS</code>
 
 <br clear="left" />
